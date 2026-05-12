@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Area Of Circle</title>
+    <link rel="stylesheet" href="stle.css">
+</head>
+<body>
+    
+
+    <div class="container">
+        <h1>Area Of Circle</h1>
+        
+        <div class="input-group">
+            <label for="inputRadius">Radius</label>
+            <input type="number" id="inputRadius" placeholder="Enter radius">
+        </div>
+
+        <div class="input-group">
+            <label for="inputPi">Pi Value</label>
+            <input type="number" id="inputPi" placeholder="Enter pi (default: 3.14)">
+        </div>
+
+        <button onclick="calculateArea()">Calculate Area</button>
+        
+        <div class="result">
+            <p id="outputArea"></p>
+        </div>
+    </div>
+
+</body>
+<script src="script.js"></script>
+</html>
